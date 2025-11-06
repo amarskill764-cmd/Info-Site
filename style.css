@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.navbar-nav li a:hover{
+    background-color: rgb(91, 80, 68);
+    color: white;
+    border-radius: 5px;
+}
+
+.details {
+    text-align: justify;
+}
+
+.rounded-circle{
+    height: 90px;
+    width: 90px;
+}
+
+.card-text{
+    text-align: justify;
+}
