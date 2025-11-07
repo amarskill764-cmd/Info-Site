@@ -22,3 +22,9 @@
 .card-text{
     text-align: justify;
 }
+
+.bg-dark{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
